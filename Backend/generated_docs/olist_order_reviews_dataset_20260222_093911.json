@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093911",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_order_reviews_dataset"
+  },
+  "schema": {
+    "table": "olist_order_reviews_dataset",
+    "schema": "public",
+    "full_name": "olist_order_reviews_dataset",
+    "columns": [
+      {
+        "name": "review_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "order_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "review_score",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "review_comment_title",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "review_comment_message",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "review_creation_date",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "review_answer_timestamp",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "This database table, olist_order_reviews_dataset, stores customer reviews for orders, including review scores, comments, and timestamps, allowing for analysis of customer satisfaction and feedback. The data can be used to improve customer service, identify trends and patterns in customer feedback, and make informed business decisions. By leveraging this data, companies can enhance their overall customer experience and build stronger relationships with their customers."
+}

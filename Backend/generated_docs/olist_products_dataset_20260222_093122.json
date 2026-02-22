@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093122",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_products_dataset"
+  },
+  "schema": {
+    "table": "olist_products_dataset",
+    "schema": "public",
+    "full_name": "olist_products_dataset",
+    "columns": [
+      {
+        "name": "product_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_category_name",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_name_lenght",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_description_lenght",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_photos_qty",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_weight_g",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_length_cm",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_height_cm",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_width_cm",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "The olist_products_dataset table stores information about various products, including their category, dimensions, weight, and description details. This database is designed to provide a comprehensive overview of products, allowing for analysis and insights into product characteristics and categories. By leveraging this data, businesses can inform product development, marketing strategies, and customer experience initiatives to drive growth and improvement."
+}

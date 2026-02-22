@@ -24,7 +24,7 @@ export default function ConnectPage() {
       if (url.includes('user:password')) {
         throw new Error('Please replace "user:password" with your actual database credentials.')
       }
-      
+
       const res = await api.connectDb(url)
       if (res.success) {
         localStorage.setItem('datalens_db_url', url)
@@ -36,9 +36,9 @@ export default function ConnectPage() {
       }
     } catch (err) {
       if (err instanceof Error && err.message.includes('user:password')) {
-         setError(err.message)
+        setError(err.message)
       } else {
-         setError(err instanceof Error ? err.message : 'Connection failed')
+        setError(err instanceof Error ? err.message : 'Connection failed')
       }
     } finally {
       setLoading(false)
@@ -52,19 +52,19 @@ export default function ConnectPage() {
         <p className={styles.subtitle}>Intelligent Data Dictionary Agent</p>
         <form onSubmit={handleSubmit} className={styles.form}>
           <label htmlFor="url" className={styles.label}>
-            PostgreSQL connection string
+            Database connection string
           </label>
           <input
             id="url"
             type="text"
             value={url}
             onChange={(e) => setUrl(e.target.value)}
-            placeholder="postgresql://user:pass@host:5432/dbname"
+            placeholder="postgresql://user:pass@host:5432/dbname or mysql+pymysql://user:pass@host:3306/dbname"
             className={styles.input}
             disabled={loading}
           />
           <div className={styles.hint}>
-            Try: <code>postgresql://postgres:tiger@localhost:5432/business_data</code> or <code>postgresql://postgres:postgres@localhost:5432/postgres</code>
+            Try: <code>postgresql://postgres:tiger@localhost:5432/business_data</code> or <code>mysql+pymysql://root:tiger@localhost:3306/business_data</code>
           </div>
           <button type="submit" className={styles.button} disabled={loading}>
             {loading ? 'Connecting…' : 'Connect'}

@@ -7,7 +7,7 @@ from typing import Any
 from sqlalchemy import text
 from sqlalchemy.engine import Engine
 
-from connectors.postgres import PostgresConnector
+from connectors.base import BaseConnector
 
 logger = logging.getLogger(__name__)
 
@@ -18,9 +18,10 @@ _NUMERIC_TYPES = ("INT", "NUMERIC", "DECIMAL", "FLOAT", "DOUBLE", "REAL", "BIGIN
 class DQEngine:
     """Compute data quality metrics for tables."""
 
-    def __init__(self, connector: PostgresConnector) -> None:
+    def __init__(self, connector: BaseConnector) -> None:
         self._connector = connector
-        self._engine = connector.get_engine()
+        # Access the engine from connector; MySQL connector keeps _engine as well.
+        self._engine = getattr(connector, "_engine", None)
 
     def profile_table(self, table_name: str, schema: str = "public") -> dict[str, Any]:
         """

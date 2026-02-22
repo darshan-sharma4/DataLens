@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093122",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_order_items_dataset"
+  },
+  "schema": {
+    "table": "olist_order_items_dataset",
+    "schema": "public",
+    "full_name": "olist_order_items_dataset",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "order_item_id",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "seller_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "shipping_limit_date",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "price",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "freight_value",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "This database table, olist_order_items_dataset, stores information about individual items within customer orders, including details such as order and product identifiers, seller information, and financial data like price and freight value. The data in this table can be used to analyze sales trends, monitor shipping performance, and optimize pricing strategies. By examining the relationships between these variables, businesses can gain valuable insights into their operations and make data-driven decisions to improve customer satisfaction and revenue growth."
+}

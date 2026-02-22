@@ -27,8 +27,8 @@ export default function TablePage() {
           api.getTableDq(tableName, dqRefresh > 0).catch(() => null),
           api.getTableRelationships(tableName).catch(() => null)
         ]).then(([d, r]) => {
-            setDq(d)
-            if (r) setRelationships(r)
+          setDq(d)
+          if (r) setRelationships(r)
         })
       })
       .catch((e) => setError(e.message))
@@ -162,10 +162,10 @@ export default function TablePage() {
         </section>
       )}
 
-      {relationships && !relationships.error && (relationships.outgoing_relationships?.length > 0 || relationships.incoming_relationships?.length > 0) && (
+      {relationships && !('error' in relationships) && (relationships.outgoing_relationships?.length > 0 || relationships.incoming_relationships?.length > 0) && (
         <section className={styles.section}>
           <h2>Relationships (MCP Inspection)</h2>
-          
+
           {relationships.outgoing_relationships?.length > 0 && (
             <div className={styles.relGroup}>
               <h3>Outgoing Relationships (Foreign Keys)</h3>

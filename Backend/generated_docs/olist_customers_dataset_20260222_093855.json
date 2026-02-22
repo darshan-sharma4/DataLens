@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093855",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_customers_dataset"
+  },
+  "schema": {
+    "table": "olist_customers_dataset",
+    "schema": "public",
+    "full_name": "olist_customers_dataset",
+    "columns": [
+      {
+        "name": "customer_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_unique_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_zip_code_prefix",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_city",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_state",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "The olist_customers_dataset table stores information about customers, including their unique identifiers, geographic locations, and contact details. This data can be used to analyze customer demographics, behaviors, and preferences, helping businesses to tailor their marketing strategies and improve customer engagement. By leveraging this data, companies can gain valuable insights into their customer base and make informed decisions to drive business growth."
+}

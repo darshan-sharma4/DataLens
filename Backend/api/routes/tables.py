@@ -7,7 +7,7 @@ from fastapi import APIRouter, HTTPException, Query
 
 from core.connection_store import get_active_connector, get_active_url
 from core.metadata_store import get_table_summary, get_dq_results, list_stored_tables, save_dq_results
-from connectors.postgres import PostgresConnector
+from connectors.base import BaseConnector
 from services.introspection import IntrospectionEngine
 from services.dq_engine import DQEngine
 from models.schemas import TableSchema, TableSummary, TableDQ, ColumnSchema, ForeignKeySchema, ConstraintSchema, ColumnDQ
@@ -17,9 +17,9 @@ logger = logging.getLogger(__name__)
 router = APIRouter(prefix="", tags=["tables"])
 
 
-def _get_connector() -> PostgresConnector:
+def _get_connector() -> BaseConnector:
     connector = get_active_connector()
-    if connector is None or not isinstance(connector, PostgresConnector):
+    if connector is None:
         raise HTTPException(status_code=400, detail="Not connected. Call POST /connect-db first.")
     return connector
 

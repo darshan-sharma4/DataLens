@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093855",
+    "generator": "DataLens AI",
+    "table_full_name": "datalens.dq_results"
+  },
+  "schema": {
+    "table": "dq_results",
+    "schema": "datalens",
+    "full_name": "datalens.dq_results",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "default": "nextval('datalens.dq_results_id_seq'::regclass)"
+      },
+      {
+        "name": "connection_hash",
+        "type": "VARCHAR(64)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "schema_name",
+        "type": "VARCHAR(128)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "table_name",
+        "type": "VARCHAR(128)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "row_count",
+        "type": "INTEGER",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "dq_json",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "version",
+        "type": "INTEGER",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "created_at",
+        "type": "TIMESTAMP",
+        "nullable": true,
+        "default": "CURRENT_TIMESTAMP"
+      }
+    ],
+    "primary_keys": [
+      "id"
+    ],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "The dq_results table stores data quality results for various database tables, including row counts and additional quality metrics in JSON format. This data is tracked over time, with each result associated with a specific database connection, schema, and table. The table provides a centralized repository for monitoring and analyzing data quality across different datasets and systems."
+}

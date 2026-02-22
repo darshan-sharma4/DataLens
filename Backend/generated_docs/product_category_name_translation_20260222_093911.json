@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093911",
+    "generator": "DataLens AI",
+    "table_full_name": "product_category_name_translation"
+  },
+  "schema": {
+    "table": "product_category_name_translation",
+    "schema": "public",
+    "full_name": "product_category_name_translation",
+    "columns": [
+      {
+        "name": "product_category_name",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_category_name_english",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "This database table stores translations of product category names, allowing for the mapping of names in various languages to their corresponding English translations. The table contains two columns, one for the original product category name and another for its English equivalent, enabling efficient language conversion for international product catalogs. By leveraging this table, businesses can easily manage and maintain multilingual product categories, enhancing customer experiences across diverse linguistic markets."
+}

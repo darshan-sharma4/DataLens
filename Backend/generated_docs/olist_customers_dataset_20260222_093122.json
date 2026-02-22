@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093122",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_customers_dataset"
+  },
+  "schema": {
+    "table": "olist_customers_dataset",
+    "schema": "public",
+    "full_name": "olist_customers_dataset",
+    "columns": [
+      {
+        "name": "customer_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_unique_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_zip_code_prefix",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_city",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "customer_state",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "The olist_customers_dataset table stores information about customers, including their unique identifiers, geographic locations such as zip code prefix, city, and state. This data can be used to analyze customer demographics and behavior, helping businesses to better understand their target audience and tailor their marketing strategies. By leveraging this customer data, companies can make informed decisions to drive growth and improve customer engagement."
+}

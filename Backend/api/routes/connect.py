@@ -9,6 +9,7 @@ from core.config import get_settings
 from core.connection_store import set_active_connection, get_active_connector
 from core.database import reset_connection, test_connection, get_engine
 from connectors.postgres import PostgresConnector
+from connectors.mysql import MySQLConnector
 from models.schemas import ConnectRequest, ConnectResponse
 
 logger = logging.getLogger(__name__)
@@ -25,10 +26,19 @@ async def connection_status() -> dict:
 
 @router.post("/connect-db", response_model=ConnectResponse)
 async def connect_db(req: ConnectRequest) -> ConnectResponse:
-    """Connect to PostgreSQL and store connection."""
+    """Connect to database and store connection."""
     url = req.connection_string.strip()
-    if not url.lower().startswith("postgresql"):
+    url_lower = url.lower()
+
+    # Default to PostgreSQL if no scheme is provided
+    if not url_lower.startswith("postgresql") and not url_lower.startswith("mysql"):
         url = "postgresql://" + url
+        url_lower = url.lower()
+
+    # Force MySQL to use PyMySQL driver to avoid MySQLdb dependency
+    if url_lower.startswith("mysql://"):
+        url = "mysql+pymysql://" + url.split("://", 1)[1]
+        url_lower = url.lower()
 
     success, msg = test_connection(url)
     if not success:
@@ -37,7 +47,12 @@ async def connect_db(req: ConnectRequest) -> ConnectResponse:
 
     reset_connection(url)
     engine = get_engine(url)
-    connector = PostgresConnector(engine)
+    
+    if url_lower.startswith("mysql"):
+        connector = MySQLConnector(engine)
+    else:
+        connector = PostgresConnector(engine)
+        
     tables = connector.extract_tables()
     set_active_connection(url, connector)
 

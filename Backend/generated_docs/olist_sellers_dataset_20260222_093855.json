@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093855",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_sellers_dataset"
+  },
+  "schema": {
+    "table": "olist_sellers_dataset",
+    "schema": "public",
+    "full_name": "olist_sellers_dataset",
+    "columns": [
+      {
+        "name": "seller_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "seller_zip_code_prefix",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "seller_city",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "seller_state",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "The olist_sellers_dataset table contains information about individual sellers, including their unique identifier, zip code prefix, city, and state. This data can be used to analyze seller demographics, location-based trends, and geographic distribution of sellers. By leveraging this information, businesses can gain insights into their seller network and make informed decisions to optimize their operations and improve customer satisfaction."
+}

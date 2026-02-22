@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "generated_at": "20260222_085900",
+    "generator": "DataLens AI",
+    "table_full_name": "social.relationships"
+  },
+  "schema": {
+    "table": "social.relationships",
+    "schema": "public",
+    "full_name": "social.relationships",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "followerUserid",
+        "type": "INTEGER",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "followedUserid",
+        "type": "INTEGER",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [
+      "id"
+    ],
+    "foreign_keys": [
+      {
+        "columns": [
+          "followedUserid"
+        ],
+        "referred_table": "users",
+        "referred_schema": "social",
+        "referred_columns": [
+          "id"
+        ]
+      },
+      {
+        "columns": [
+          "followerUserid"
+        ],
+        "referred_table": "users",
+        "referred_schema": "social",
+        "referred_columns": [
+          "id"
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "unique",
+        "name": "id_UNIQUE",
+        "columns": [
+          "id"
+        ]
+      }
+    ]
+  },
+  "ai_description": "The social.relationships table stores information about the relationships between users on a social platform, specifically who is following whom. It maintains a record of each unique follower-followed pair, with references to the respective user IDs in the social.users table. This allows for efficient management and analysis of user connections and social networks."
+}

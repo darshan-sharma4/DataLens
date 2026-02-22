@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093911",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_order_payments_dataset"
+  },
+  "schema": {
+    "table": "olist_order_payments_dataset",
+    "schema": "public",
+    "full_name": "olist_order_payments_dataset",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "payment_sequential",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "payment_type",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "payment_installments",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "payment_value",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "This database table, olist_order_payments_dataset, stores information about payments made for orders, including the type of payment, number of installments, and payment value. The data is linked to specific orders through the order_id column, allowing for analysis of payment trends and patterns. By examining this data, businesses can gain insights into customer payment behavior and optimize their payment processing systems accordingly."
+}

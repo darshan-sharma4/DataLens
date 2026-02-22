@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093122",
+    "generator": "DataLens AI",
+    "table_full_name": "datalens.table_summaries"
+  },
+  "schema": {
+    "table": "table_summaries",
+    "schema": "datalens",
+    "full_name": "datalens.table_summaries",
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "default": "nextval('datalens.table_summaries_id_seq'::regclass)"
+      },
+      {
+        "name": "connection_hash",
+        "type": "VARCHAR(64)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "schema_name",
+        "type": "VARCHAR(128)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "table_name",
+        "type": "VARCHAR(128)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "full_name",
+        "type": "VARCHAR(256)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "metadata_json",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ai_description",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "version",
+        "type": "INTEGER",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "created_at",
+        "type": "TIMESTAMP",
+        "nullable": true,
+        "default": "CURRENT_TIMESTAMP"
+      }
+    ],
+    "primary_keys": [
+      "id"
+    ],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "The table_summaries database table is a central repository for storing and managing metadata about various database tables, including their schema, name, and connection details. This table enables efficient tracking and versioning of database tables, facilitating data analysis and management. By storing additional information such as AI-generated descriptions and metadata in JSON format, the table_summaries table provides a comprehensive overview of the database structure and content."
+}

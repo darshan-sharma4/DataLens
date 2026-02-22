@@ -99,3 +99,5 @@ Set `GEMINI_API_KEY` in Backend/.env or as environment variable for AI features.
 - Run **Generate AI description** on a table page to create summaries
 - Run **Generate docs** (for all tables) before using Chat for better context
 - Chat uses FAISS + embeddings for semantic search over schema metadata
+
+<!-- python -m  uvicorn main:app --reload  -->

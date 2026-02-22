@@ -9,7 +9,7 @@ from pydantic import BaseModel, Field
 class ConnectRequest(BaseModel):
     """Request to connect to a database."""
 
-    connection_string: str = Field(..., description="PostgreSQL connection URL")
+    connection_string: str = Field(..., description="Database connection URL")
 
 
 class ConnectResponse(BaseModel):

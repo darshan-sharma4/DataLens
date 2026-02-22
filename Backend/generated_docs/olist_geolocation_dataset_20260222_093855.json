@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093855",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_geolocation_dataset"
+  },
+  "schema": {
+    "table": "olist_geolocation_dataset",
+    "schema": "public",
+    "full_name": "olist_geolocation_dataset",
+    "columns": [
+      {
+        "name": "geolocation_zip_code_prefix",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "geolocation_lat",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "geolocation_lng",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "geolocation_city",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "geolocation_state",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "The olist_geolocation_dataset table stores geographic location data, including zip code prefixes, latitude and longitude coordinates, and city and state names. This information can be used to map and analyze the locations of customers, businesses, or other entities, providing valuable insights for marketing, logistics, and other business purposes. By leveraging this data, organizations can better understand their target markets and make informed decisions about resource allocation and strategic planning."
+}

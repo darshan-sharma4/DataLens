@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093911",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_order_items_dataset"
+  },
+  "schema": {
+    "table": "olist_order_items_dataset",
+    "schema": "public",
+    "full_name": "olist_order_items_dataset",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "order_item_id",
+        "type": "BIGINT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "seller_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "shipping_limit_date",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "price",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "freight_value",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "This database table, olist_order_items_dataset, stores information about individual items within customer orders, including the order and product details, seller information, and shipping timelines. The data also includes financial details such as the price of the item and the freight value, allowing for analysis of order profitability and shipping costs. By analyzing this data, businesses can gain insights into customer purchasing behavior, optimize their shipping and pricing strategies, and improve their overall e-commerce operations."
+}

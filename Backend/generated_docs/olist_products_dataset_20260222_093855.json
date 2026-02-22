@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "generated_at": "20260222_093855",
+    "generator": "DataLens AI",
+    "table_full_name": "olist_products_dataset"
+  },
+  "schema": {
+    "table": "olist_products_dataset",
+    "schema": "public",
+    "full_name": "olist_products_dataset",
+    "columns": [
+      {
+        "name": "product_id",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_category_name",
+        "type": "TEXT",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_name_lenght",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_description_lenght",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_photos_qty",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_weight_g",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_length_cm",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_height_cm",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "product_width_cm",
+        "type": "DOUBLE PRECISION",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "primary_keys": [],
+    "foreign_keys": [],
+    "constraints": []
+  },
+  "ai_description": "This company operates an e-commerce platform that sells a wide range of products, with a focus on providing detailed product information to customers. The olist_products_dataset table stores key product details, including product category, name, description, photos, weight, and dimensions, to facilitate informed purchasing decisions. By analyzing this data, the company can gain insights into product trends and customer preferences to optimize their product offerings and improve overall customer satisfaction."
+}

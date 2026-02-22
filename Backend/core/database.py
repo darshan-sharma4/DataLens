@@ -1,4 +1,4 @@
-"""Database connection and session management for target PostgreSQL."""
+"""Database connection and session management for target database."""
 
 import logging
 from contextlib import contextmanager
